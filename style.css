@@ -1,0 +1,85 @@
+body{
+    height: 100vh;
+    background-color: rgb(143, 124, 147);
+}
+
+
+.conjunto_1{
+
+    height: 30%;
+    width: 100%;
+    background-color: blueviolet;
+
+}
+
+
+.conjunto_1A{
+    width: 40%;
+    background-color: brown;
+    height: 100%;
+}
+
+.conjunto_1B{
+    width: 60;
+    background-color: rgb(19, 151, 26);
+    height: 100%;
+
+}
+
+
+.conjunto_2{
+    display: flex;
+    height: 70%;
+    width: 100%;
+    background-color: rgb(60, 119, 228);
+}
+
+
+.conjunto_2-1{
+    width: 70%;
+    background-color: rgb(255, 0, 0);
+    height: 100%;
+}
+
+.conjunto_2-1-1{
+    height: 50%;
+    width: 100%;
+    background-color: rgb(215, 221, 221);
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.conjunto_C{
+    background-color: rgb(70, 75, 70);
+    height: 100%;
+    width: 50%;
+}
+
+.conjunto_D{
+    background-color: rgb(11, 24, 9);
+    height: 100%;
+    width: 50%;
+}
+
+.conjunto_E{
+    background-color: rgb(255, 255, 255);
+    height: 100%;
+    width: 50%;
+}
+
+.conjunto_2-1-2{
+    height: 50%;
+    width: 100%;
+    background-color: darkgreen;
+}
+
+.conjunto_2-2{
+    width: 30%;
+    background-color: rgb(253, 4, 116);
+    height: 100%;
+
+}
+
+
+
